@@ -12,7 +12,8 @@ A collection of self-contained expository notes introducing the differential-geo
 | **02** | **Exterior Calculus, Vector Identities, and Electromagnetism** | Exterior derivative ($d^2 = 0$), Hodge star operator ($\star$), unification of gradient, curl, and divergence, covariant Maxwell's equations ($dF = 0$, $d{\star}F = J$), electromagnetic 1-form potential $A$, and an introduction to gauge invariance. | [PDF (ES)](./EM.pdf) |
 | **03** | **A First Geometric Approach to Hamiltonian Mechanics** | Introductory overview of tangent and cotangent bundles ($TM$, $T^*M$), canonical momenta as 1-forms, Liouville 1-form, Poincaré symplectic 2-form ($\omega = dp_i \wedge dq^i$), canonical transformations via pullbacks, and coordinate-free Hamilton's equations ($i_X \omega = -dH$). | [PDF (ES)](./Mecanica.pdf) |
 
-> **Going deeper into Hamiltonian Mechanics:** Note **03** is intended strictly as a conceptual **first approach** to the geometric formulation of classical mechanics. For a deeper and more rigorous treatment of symplectic manifolds, Hamiltonian flows, and geometric mechanics, please consult the dedicated [Symplectic Mechanics](https://github.com/aklibouchekal63-beep/symplectic-mechanics) repository.
+> **Going deeper into Hamiltonian Mechanics:** Note **03** is intended strictly as a conceptual **first approach** to the geometric formulation of classical mechanics. For a deeper and more rigorous treatment of symplectic manifolds, Hamiltonian flows, and geometric mechanics, please consult the dedicated [Symplectic Mechanics](https://github.com/aklibouchekal63-beep/Simplectic-Mechanics-
+) repository.
 
 ## Motivation
 
